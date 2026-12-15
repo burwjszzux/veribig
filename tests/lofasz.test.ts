@@ -15,13 +15,15 @@ test("Lofasz.setSize replaces the current size", () => {
   expect(lofasz.getSize()).toBe(LofaszSize.BIG);
 });
 
-test("Lofasz.insert logs the YouTube URL once", ({ onTestFinished }) => {
-  const log = vi.spyOn(console, "log").mockImplementation(() => {});
+test("Lofasz.insert logs the horse-themed message with the URL on its own line", ({
+  onTestFinished,
+}) => {
+  const info = vi.spyOn(console, "info").mockImplementation(() => {});
   onTestFinished(() => {
-    log.mockRestore();
+    info.mockRestore();
   });
   new Lofasz().insert();
-  expect(log).toHaveBeenCalledExactlyOnceWith(
-    "https://www.youtube.com/watch?v=uFil9Vrzo9Y",
+  expect(info).toHaveBeenCalledExactlyOnceWith(
+    "🐴 Very? \nhttps://www.youtube.com/watch?v=uFil9Vrzo9Y",
   );
 });

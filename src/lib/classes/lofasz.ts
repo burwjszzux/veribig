@@ -18,6 +18,6 @@ export class Lofasz {
   }
 
   insert(): void {
-    console.log("https://www.youtube.com/watch?v=uFil9Vrzo9Y");
+    console.info("🐴 Very? \nhttps://www.youtube.com/watch?v=uFil9Vrzo9Y");
   }
 }
