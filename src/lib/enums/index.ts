@@ -1,1 +1,1 @@
-export * from "./lofasz_size.enum";
+export * from "./lofasz-size.enum";
